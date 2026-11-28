@@ -163,6 +163,8 @@ AGS_GLOBAL_SETTINGS = {
 	DepletedMinesYield = 0.15,
 	TreeRegrowth = false,
 	TreeRegrowthDelay = 900, -- seconds
+	BuildOrderTrainer = false,
+	BuildOrderTrainerStartPaused = true, -- only used when BuildOrderTrainer is on
 	
 	ScatteredScout = false, -- defined only for nomad
 	StartingMonks = 1, --undefined
@@ -455,6 +457,12 @@ function AGS_GlobalSettings_DefineLegacySettings(category)
 	end
 	if category.option_legacy_setting_wonder_construction ~= nil then
 		AGS_GLOBAL_SETTINGS.WonderConstruction = category.option_legacy_setting_wonder_construction
+	end
+	if category.option_legacy_setting_build_order_trainer ~= nil then
+		AGS_GLOBAL_SETTINGS.BuildOrderTrainer = category.option_legacy_setting_build_order_trainer
+	end
+	if category.option_legacy_setting_build_order_trainer_start_paused ~= nil then
+		AGS_GLOBAL_SETTINGS.BuildOrderTrainerStartPaused = category.option_legacy_setting_build_order_trainer_start_paused
 	end
 	if category.option_legacy_setting_tree_regrowth then
 		AGS_GlobalSettings_SetTreeRegrowth(category.option_legacy_setting_tree_regrowth)
