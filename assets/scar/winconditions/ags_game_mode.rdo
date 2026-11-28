@@ -11203,10 +11203,10 @@
 							<DataValue Name="WinCondition::BooleanOptionUIDescriptor">12598238285683835085</DataValue>
 							<DataValue Name="WinCondition::BooleanOptionUIDescriptor">9490983706200757175</DataValue>
 							<DataValue Name="WinCondition::BooleanOptionUIDescriptor">6810242081811889173</DataValue>
-							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">9817835778246734482</DataValue>
-							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">11509623894155777392</DataValue>
 							<DataValue Name="WinCondition::BooleanOptionUIDescriptor">12606290800555421294</DataValue>
 							<DataValue Name="WinCondition::BooleanOptionUIDescriptor">16652313585374418182</DataValue>
+							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">9817835778246734482</DataValue>
+							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">11509623894155777392</DataValue>
 							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">15645952372931279831</DataValue>
 							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">3784647115333268549</DataValue>
 							<DataValue Name="WinCondition::EnumerationOptionUIDescriptor">17798444291397955965</DataValue>
