@@ -1173,12 +1173,9 @@ function AGS_GlobalSettings_SetDepletedMines(depleted_mines)
 end
 
 -- Tree Regrowth dropdown: Off, or the delay before a used-up tree grows back.
--- The 1 and 3 minute choices are for testing.
 function AGS_GlobalSettings_SetTreeRegrowth(tree_regrowth)
 	local items = tree_regrowth.enum_items
 	local delays = {
-		[items.tree_regrowth_1] = 60,
-		[items.tree_regrowth_3] = 180,
 		[items.tree_regrowth_10] = 600,
 		[items.tree_regrowth_15] = 900,
 		[items.tree_regrowth_20] = 1200,

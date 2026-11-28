@@ -11802,8 +11802,6 @@
 									<DataValue Name="WinCondition::OptionEnumItemUIDescriptor">11547291597916690211</DataValue>
 									<DataValue Name="WinCondition::OptionEnumItemUIDescriptor">8828903640091674329</DataValue>
 									<DataValue Name="WinCondition::OptionEnumItemUIDescriptor">14356278879153270046</DataValue>
-									<DataValue Name="WinCondition::OptionEnumItemUIDescriptor">9221152707080885909</DataValue>
-									<DataValue Name="WinCondition::OptionEnumItemUIDescriptor">16571265540240335768</DataValue>
 									<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/-->
 									<DataObject Name="" Type="WinCondition::OptionEnumItemUIDescriptor" Id="18090131644128048526" OwnerId="11509623894155777392">
 										<DataProperty Name="m_key" Type="String" Value="tree_regrowth_off"/>
@@ -11967,62 +11965,6 @@
 												<DataProperty Name="m_modPart0" Type="UInt32" Value="2261420739"/>
 												<DataProperty Name="m_modPart1" Type="UInt32" Value="1284141931"/>
 												<DataProperty Name="m_locStringKey" Type="Int32" Value="420"/>
-											</DataObject>
-										</DataProperty>
-										<DataProperty Name="m_isDefaultValue" Type="Bool" Value="false"/>
-										<DataProperty Name="m_devOnly" Type="Bool" Value="false"/>
-									</DataObject>
-									<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/-->
-									<DataObject Name="" Type="WinCondition::OptionEnumItemUIDescriptor" Id="9221152707080885909" OwnerId="11509623894155777392">
-										<DataProperty Name="m_key" Type="String" Value="tree_regrowth_1"/>
-										<DataProperty Name="m_feSummaryName" Type="Object">
-											<DataValue Name="util::ReflectLocString">10343413197060737272</DataValue>
-											<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/util::ReflectLocString/-->
-											<DataObject Name="" Type="util::ReflectLocString" Id="10343413197060737272" OwnerId="9221152707080885909">
-												<DataProperty Name="m_modPart2" Type="UInt32" Value="4053987228"/>
-												<DataProperty Name="m_modPart3" Type="UInt32" Value="3156239709"/>
-												<DataProperty Name="m_modPart0" Type="UInt32" Value="2261420739"/>
-												<DataProperty Name="m_modPart1" Type="UInt32" Value="1284141931"/>
-												<DataProperty Name="m_locStringKey" Type="Int32" Value="421"/>
-											</DataObject>
-										</DataProperty>
-										<DataProperty Name="m_feName" Type="Object">
-											<DataValue Name="util::ReflectLocString">2464445921168649377</DataValue>
-											<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/util::ReflectLocString/-->
-											<DataObject Name="" Type="util::ReflectLocString" Id="2464445921168649377" OwnerId="9221152707080885909">
-												<DataProperty Name="m_modPart2" Type="UInt32" Value="4053987228"/>
-												<DataProperty Name="m_modPart3" Type="UInt32" Value="3156239709"/>
-												<DataProperty Name="m_modPart0" Type="UInt32" Value="2261420739"/>
-												<DataProperty Name="m_modPart1" Type="UInt32" Value="1284141931"/>
-												<DataProperty Name="m_locStringKey" Type="Int32" Value="421"/>
-											</DataObject>
-										</DataProperty>
-										<DataProperty Name="m_isDefaultValue" Type="Bool" Value="false"/>
-										<DataProperty Name="m_devOnly" Type="Bool" Value="false"/>
-									</DataObject>
-									<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/-->
-									<DataObject Name="" Type="WinCondition::OptionEnumItemUIDescriptor" Id="16571265540240335768" OwnerId="11509623894155777392">
-										<DataProperty Name="m_key" Type="String" Value="tree_regrowth_3"/>
-										<DataProperty Name="m_feSummaryName" Type="Object">
-											<DataValue Name="util::ReflectLocString">13894013715859135682</DataValue>
-											<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/util::ReflectLocString/-->
-											<DataObject Name="" Type="util::ReflectLocString" Id="13894013715859135682" OwnerId="16571265540240335768">
-												<DataProperty Name="m_modPart2" Type="UInt32" Value="4053987228"/>
-												<DataProperty Name="m_modPart3" Type="UInt32" Value="3156239709"/>
-												<DataProperty Name="m_modPart0" Type="UInt32" Value="2261420739"/>
-												<DataProperty Name="m_modPart1" Type="UInt32" Value="1284141931"/>
-												<DataProperty Name="m_locStringKey" Type="Int32" Value="422"/>
-											</DataObject>
-										</DataProperty>
-										<DataProperty Name="m_feName" Type="Object">
-											<DataValue Name="util::ReflectLocString">6785426620172312698</DataValue>
-											<!--WinCondition/WinCondition::OptionsUIDescriptor/WinCondition::OptionSectionUIDescriptor/WinCondition::EnumerationOptionUIDescriptor/WinCondition::OptionEnumItemUIDescriptor/util::ReflectLocString/-->
-											<DataObject Name="" Type="util::ReflectLocString" Id="6785426620172312698" OwnerId="16571265540240335768">
-												<DataProperty Name="m_modPart2" Type="UInt32" Value="4053987228"/>
-												<DataProperty Name="m_modPart3" Type="UInt32" Value="3156239709"/>
-												<DataProperty Name="m_modPart0" Type="UInt32" Value="2261420739"/>
-												<DataProperty Name="m_modPart1" Type="UInt32" Value="1284141931"/>
-												<DataProperty Name="m_locStringKey" Type="Int32" Value="422"/>
 											</DataObject>
 										</DataProperty>
 										<DataProperty Name="m_isDefaultValue" Type="Bool" Value="false"/>
