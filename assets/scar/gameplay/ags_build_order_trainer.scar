@@ -138,6 +138,11 @@ Core_RegisterModule(BOT_MODULE)
 -- Called from AGS_Cardinal_OnGameSetup after the lobby settings are read.
 function AGS_BuildOrderTrainer_UpdateModuleSettings()
 	AGS_Print("AGS_BuildOrderTrainer_UpdateModuleSettings")
+	-- Remove a panel left over from an earlier match, whether or not the trainer is on
+	-- (a player saw the panel in a match with the trainer off, after leaving a match with it
+	-- on without restarting the game). The panel is created later, in OnStarting.
+	-- Local UI only; the saved position and last build per civ are not touched.
+	pcall(UI_Remove, BOT.ui)
 	if not AGS_GLOBAL_SETTINGS.BuildOrderTrainer or UI_IsReplay() then
 		Core_UnregisterModule(BOT_MODULE)
 	end
